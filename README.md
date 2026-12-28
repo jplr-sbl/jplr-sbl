@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm jplr-sbl 👋
 
-<!--
-**jplr-sbl/jplr-sbl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build practical Android apps and lightweight tools—mostly focused on local-first software, Kotlin/Java, and clean interfaces.
 
-Here are some ideas to get you started:
+## Featured Projects
+- **[finesse](https://github.com/jplr-sbl/finesse)** — Android music player for local collections (Kotlin, Jetpack Compose, Media3).
+- **[FolderSeal](https://github.com/jplr-sbl/First-Repo)** — Authenticated folder encryption for Android internal storage and SD cards (Java).
+- **[HackchiFELProbe](https://github.com/jplr-sbl/HackchiFELProbe)** — Android USB host test utility for NES Classic FEL mode (Java).
+- **[Imageboard](https://github.com/jplr-sbl/Imageboard)** — Single-file static web app for GitHub Pages (HTML).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Exploring
+- Android & Kotlin / Jetpack Compose
+- Open-source contributions, tooling, and documentation
